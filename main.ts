@@ -10,6 +10,7 @@
 // files and 48 MiB. Copy order is sorted so runs are deterministic.
 //
 // Local check:  mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Judged from screenshots: cover shows markers found, some still hidden.
 
 import { copyFileSync, existsSync, mkdirSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
